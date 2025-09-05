@@ -1,0 +1,9 @@
+# Archivos de configuración personal
+config.json
+*.deb
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+build/
+dist/
